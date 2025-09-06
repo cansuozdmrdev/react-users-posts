@@ -1,0 +1,138 @@
+.content {
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  h2 {
+    text-align: center;
+  }
+  
+  .add-button-container {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .add-button-container button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  /* Masaüstü tablo */
+  .table-container {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .users-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .users-table th,
+  .users-table td {
+    border: 1px solid #ddd;
+    padding: 0.5rem;
+    text-align: left;
+  }
+  
+  .users-table th {
+    background-color: #f2f2f2;
+  }
+  
+  .users-table button {
+    margin-right: 0.5rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .delete-btn {
+    background-color: #f44336;
+    color: #fff;
+  }
+  
+  /* Mobil kart görünümü */
+  .cards-container {
+    display: none;
+  }
+  
+  .user-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .card-actions button {
+    margin-right: 0.5rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .card-actions .delete-btn {
+    background-color: #f44336;
+    color: #fff;
+  }
+  
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 5px;
+    width: 90%;
+    max-width: 400px;
+  }
+  
+  .modal-content input {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+    padding: 0.4rem;
+  }
+  
+  .modal-actions {
+    text-align: right;
+  }
+  
+  .modal-actions button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .modal-actions button:first-child {
+    background-color: #4CAF50;
+    color: #fff;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .table-container {
+      display: none;
+    }
+    .cards-container {
+      display: block;
+    }
+  }
+  

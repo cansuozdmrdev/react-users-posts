@@ -1,0 +1,47 @@
+/* Genel stil */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  background-color: #7e7c7c;
+  padding: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap; /* Küçük ekranlarda alt alta geçmesi için */
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* İçerik alanı */
+.content {
+  padding: 1rem;
+  overflow-x: auto; /* Küçük ekranlarda tablo taşmasını önler */
+}
+
+/* Tablo genel stil */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 300px; /* Küçük ekranlar için minimum tablo genişliği */
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+/* Butonlar */
+button {
+  margin-right: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  cursor: pointer;
+}
+

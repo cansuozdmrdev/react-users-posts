@@ -1,0 +1,136 @@
+.posts-content {
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  h2 {
+    text-align: center;
+  }
+  
+  .add-button-container {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .add-button-container button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #2196F3;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  /* Masaüstü tablo */
+  .table-container {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .posts-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .posts-table th,
+  .posts-table td {
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    text-align: left;
+  }
+  
+  .posts-table th {
+    background-color: #f2f2f2;
+  }
+  
+  .posts-table button {
+    margin-right: 0.5rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .delete-btn {
+    background-color: #f44336;
+    color: #fff;
+  }
+  
+  /* Mobil kart görünümü */
+  .cards-container {
+    display: none;
+  }
+  
+  .post-card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .card-actions button {
+    margin-right: 0.5rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .card-actions .delete-btn {
+    background-color: #f44336;
+    color: #fff;
+  }
+  
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+  }
+  
+  .modal-content input,
+  .modal-content textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+    padding: 0.4rem;
+  }
+  
+  .modal-actions {
+    text-align: right;
+  }
+  
+  .modal-actions button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .modal-actions button:first-child {
+    background-color: #2196F3;
+    color: #fff;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .table-container {
+      display: none;
+    }
+    .cards-container {
+      display: block;
+    }
+  }
+  
